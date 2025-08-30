@@ -11,6 +11,11 @@ export const parseLabResult = (raw: string): LabResult | undefined => {
 
   let headers: string[] | undefined;
   const labResult = lines.reduce<LabResult>((labResult, line) => {
+    // removing empty lines
+    if (!line) {
+      return labResult;
+    }
+
     // removing extra lines
     if (line.startsWith("#")) {
       return labResult;
