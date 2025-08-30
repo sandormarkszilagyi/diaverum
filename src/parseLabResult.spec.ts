@@ -70,4 +70,12 @@ describe("parse lab result function", () => {
     const result = parseLabResult(input);
     expect(result).toEqual(defaultExpectedOutput);
   });
+  it("trims values and headers", () => {
+    const input = defaultInput
+      .replace("header1", " header1 ")
+      .replace("value1-1", " value1-1 ");
+
+    const result = parseLabResult(input);
+    expect(result).toEqual(defaultExpectedOutput);
+  });
 });

@@ -36,8 +36,8 @@ export const parseLabResult = (raw: string): LabResult | undefined => {
     }
 
     const labResultItem = values.map((value, index) => ({
-      name: headers?.[index] || "",
-      value,
+      name: headers?.[index]?.trim() || "",
+      value: value?.trim(),
     }));
 
     labResult.push(labResultItem);
