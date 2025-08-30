@@ -1,8 +1,8 @@
 export function App() {
   return (
-    <section>
+    <section className="flex flex-col gap-4 p-4">
       <header>
-        <h1>Diaverum</h1>
+        <h1 className="text-2xl font-bold">Diaverum</h1>
       </header>
 
       <main>
